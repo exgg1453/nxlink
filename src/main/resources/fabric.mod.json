@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "nxlink",
+  "version": "${version}",
+  "name": "NX Link",
+  "description": "Mirrors another player's actions, held item and chat on multiplayer servers.",
+  "authors": [
+    "NX Team"
+  ],
+  "contact": {
+    "sources": "https://github.com/NX-developer"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.nxteam.nxlink.NxLinkClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
